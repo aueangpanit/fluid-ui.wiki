@@ -1,5 +1,6 @@
-# Base
-Base component for the fluid screen. All other fuild components are children of this component.
+### `import { Base } from 'fluid-components';`
+
+Base component for the fluid screen. All other fluid components are children of this component.
 
 ## Props
 | Name     | Type | Default | Description                  |
